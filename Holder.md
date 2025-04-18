@@ -1,6 +1,6 @@
 # Data Holder
 
-Please make sure you fulfill the requisites before continuing with uploading your data to the [Health-RI XNAT][https://xnat.health-ri.nl]
+Please make sure you fulfill the requisites before continuing with uploading your data to the (Health-RI XNAT)[https://xnat.health-ri.nl]
 
 ## Uploading Dicom data
 
