@@ -30,6 +30,8 @@ The path `/dest_folder` needs to be supplied with the starting `/`, so the URL w
 
 ### A complete project
 
+#### Download dicoms
+
 ```python
 import datmat
 
@@ -41,10 +43,21 @@ datmat.materialize('xnat+https://xnat.bmia.nl/projects/sandbox',
 By default only the 'DICOM' resource is downloaded per scan. To download all
 resources a query can be added to the input URL:
 
+#### Download NIFTI's
+
 ```python
 import datmat
 
-datmat.materialize('xnat+https://xnat.bmia.nl/projects/sandbox?resources=*',
+datmat.materialize('xnat+https://xnat.bmia.nl/projects/sandbox?resources=NIFTI',
+                   'eucaimresdir:///dest_folder',
+                   tempdir='/temp_directory')
+
+#### Download all resources
+
+```python
+import datmat
+
+datmat.materialize('xnat+https://xnat.bmia.nl/projects/sandbox?resources=NIFTI',
                    'eucaimresdir:///dest_folder',
                    tempdir='/temp_directory')
 ```
@@ -69,15 +82,3 @@ datmat.materialize('xnat+https://xnat.bmia.nl/search?projects=sandbox&subjects=T
 The `datmat` package is based on the IOPlugin system of Fastr. See the documentation for the [XNATStorage IOPlugin](https://fastr.readthedocs.io/en/stable/_autogen/fastr.reference.html#xnatstorage)
 for more information on querying XNAT.
 
-# Other use cases
-## Copy file to file
-```python
-import datmat
-
-datmat.materialize('file:///input_file',
-                   'file:///dest_file',
-                   tempdir='/temp_directory')
-```
-
-## Copy XNAT to XNAT
-To be implemented.
