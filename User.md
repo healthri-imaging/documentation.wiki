@@ -13,7 +13,7 @@ By linking together different plugins you can move data from one place to anothe
 A set of plugins is already installed when installing the package, but the program is set up to support development
 of custom plugins. The plugins can be called by using a URL scheme to preface the path or URL to your file. For example,
 by using `file:///home/user/file.txt` you can access the local file `/home/user/file.txt`, or by using
-`xnat+https://xnat.bmia.nl/projects/sandbox` you can access the XNAT project `sandbox` on `xnat.bmia.nl` over HTTPS.
+`xnat+https://xnat.bmia.nl/projects/sandbox` you can access the XNAT project `sandbox` on `xnat.health-ri.nl` over HTTPS.
 
 See below examples of various use cases.
 
